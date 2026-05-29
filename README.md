@@ -251,4 +251,6 @@ This repo is maintained quarterly (next update target: August 2026, timed to EU 
 
 ## About the Author
 
-Sanjay Saini is an Enterprise AI Strategy Director specializing in digital transformation and AI ROI models, covering the intersection of leadership and sovereign AI infrastructure. More analysis at [aidevdayindia.org](https://aidevdayindia.org/).
+Rishabh Saini is an AI Tools & Content Engineer passionate about artificial intelligence, automation, and creative technology. He is currently working with AgileWoW, an AI and Agile-focused learning and consulting platform that helps teams and organizations adopt modern AI-driven workflows and agile practices.
+
+[LinkedIn](https://www.linkedin.com/in/rishabh-saini-ba9832290/).
